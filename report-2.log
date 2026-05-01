@@ -1,0 +1,21 @@
+
+ Performance counter stats for './gen-2':
+
+         17,885.09 msec task-clock:u              #    1.000 CPUs utilized          
+                 0      context-switches:u        #    0.000 /sec                   
+                 0      cpu-migrations:u          #    0.000 /sec                   
+               580      page-faults:u             #   32.429 /sec                   
+    54,203,359,738      cycles:u                  #    3.031 GHz                      (83.33%)
+    39,259,677,535      stalled-cycles-frontend:u #   72.43% frontend cycles idle     (83.33%)
+    16,280,115,143      stalled-cycles-backend:u  #   30.04% backend cycles idle      (66.67%)
+    56,335,556,874      instructions:u            #    1.04  insn per cycle         
+                                                  #    0.70  stalled cycles per insn  (83.33%)
+     4,047,047,244      branches:u                #  226.280 M/sec                    (83.33%)
+           795,289      branch-misses:u           #    0.02% of all branches          (83.33%)
+
+      17.889021711 seconds time elapsed
+
+      17.730778000 seconds user
+       0.000977000 seconds sys
+
+

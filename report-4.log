@@ -1,0 +1,21 @@
+
+ Performance counter stats for './gen':
+
+         11,903.10 msec task-clock:u              #    1.994 CPUs utilized          
+                 0      context-switches:u        #    0.000 /sec                   
+                 0      cpu-migrations:u          #    0.000 /sec                   
+               769      page-faults:u             #   64.605 /sec                   
+    35,820,373,896      cycles:u                  #    3.009 GHz                      (83.30%)
+    20,954,519,430      stalled-cycles-frontend:u #   58.50% frontend cycles idle     (83.32%)
+     9,190,338,642      stalled-cycles-backend:u  #   25.66% backend cycles idle      (66.69%)
+    38,068,222,820      instructions:u            #    1.06  insn per cycle         
+                                                  #    0.55  stalled cycles per insn  (83.35%)
+     4,037,909,109      branches:u                #  339.232 M/sec                    (83.37%)
+           638,647      branch-misses:u           #    0.02% of all branches          (83.33%)
+
+       5.969178067 seconds time elapsed
+
+      11.749568000 seconds user
+       0.002972000 seconds sys
+
+
